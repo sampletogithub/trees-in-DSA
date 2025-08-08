@@ -1,0 +1,1 @@
+A collection of Data Structures & Algorithms problems I’ve solved, covering arrays, strings, linked lists, stacks, queues, trees, graphs, sorting, searching, and dynamic programming. Includes clean, well-commented solutions for learning and revision.
